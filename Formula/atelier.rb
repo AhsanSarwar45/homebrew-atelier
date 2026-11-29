@@ -1,7 +1,7 @@
 class Atelier < Formula
   desc "Visual board and multi-project dashboard for tracked work"
   homepage "https://github.com/AhsanSarwar45/atelier"
-  version "0.25.12"
+  version "0.25.13"
   license "MIT"
 
   # Chat orchestration is implemented in Rust. The provider adapters are pinned,
@@ -12,8 +12,8 @@ class Atelier < Formula
 
   on_linux do
     on_intel do
-      url "https://github.com/AhsanSarwar45/atelier/releases/download/v0.25.12/atelier-linux-x64.tar.gz"
-      sha256 "9442489364baae8c80e4bb40ec571796be4a1232839f6d7bb9746038a77a8213"
+      url "https://github.com/AhsanSarwar45/atelier/releases/download/v0.25.13/atelier-linux-x64.tar.gz"
+      sha256 "65e7a2094c27782c1f447ee5c66c005128127767294dffea732fc79ee1283ec3"
     end
   end
 
